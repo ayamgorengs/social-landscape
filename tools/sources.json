@@ -1,0 +1,19 @@
+{
+ "note": "Scan state for the weekly refresh. Only these creators and trend pages are added without approval; anything new needs Nic's sign-off first.",
+ "creators": [
+  {"name": "Julia Broome", "platform": "Instagram", "handle": "juliabroome", "last_scan": "2026-11-30"},
+  {"name": "Joel Marlinarson", "platform": "Instagram", "handle": "coldestjoel", "last_scan": "2026-11-30"},
+  {"name": "Dmitri", "platform": "TikTok", "handle": "dmitrihasideas", "last_scan": "2026-11-30"},
+  {"name": "Miranda Shanahan", "platform": "Instagram", "handle": "mirandadoesbrands", "last_scan": "2026-11-30"},
+  {"name": "Eugene Healey", "platform": "Instagram", "handle": "eugbrandstrat", "last_scan": "2026-11-30"},
+  {"name": "Pretty Little Marketer", "platform": "Instagram", "handle": "prettylittlemarketer", "last_scan": "2026-11-30"},
+  {"name": "Daily Copywriting", "platform": "Threads", "handle": "dailycopywriting", "last_scan": "2026-11-30"},
+  {"name": "Planoly", "platform": "Instagram", "handle": "planoly", "last_scan": "2026-11-11"}
+ ],
+ "trend_pages": [
+  {"source": "Later", "url": "https://later.com/blog/instagram-reels-trends/", "last_trend_date": "2026-11-27"},
+  {"source": "SocialBee", "url": "https://socialbee.com/blog/latest-instagram-trends/", "last_trend_date": "2026-11-26"},
+  {"source": "Ramdam", "url": "https://www.ramd.am/blog/trends-instagram", "last_trend_date": "2026-11-24"}
+ ],
+ "artifact": {"slug": "87e994f2-e4d3-4231-97b9-1e811322553c", "url": "https://claude.ai/artifact/HnRAhmE29Hx717e9Ho75LF"}
+}
