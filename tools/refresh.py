@@ -18,7 +18,7 @@ import json, os, re, shutil, subprocess, sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(REPO, 'tools')
 DATASETS = ['playbook', 'themes', 'benchmarks', 'sg_baseline', 'trends_2027', 'weekly_trends',
-            'ranking_signals', 'hook_bank', 'report_insights', 'platform_updates']
+            'ranking_signals', 'hook_bank', 'report_insights', 'platform_updates', 'visual_trends']
 MARK = 'const DATA='
 
 
